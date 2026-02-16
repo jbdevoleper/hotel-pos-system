@@ -154,7 +154,7 @@ function updateQuantity(id, change) {
   updateCartUI();
 }
 
-function updateCartUI() {
+function updateCartUI(){
   const cartItems = document.getElementById("cart-items");
   const cartCount = document.getElementById("cart-count");
   const subtotalEl = document.getElementById("subtotal");
